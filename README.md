@@ -6,7 +6,7 @@
 
 ## Projects
 - Google Ads Performance Dashboard (Power BI)
-- More coming soon...
+- Currently Developing- Full-stack Data Analytics Project for e-commerce sales analysis and reporting
 
 ## Skills
 - Power BI
